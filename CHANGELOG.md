@@ -1,8 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/accessibility-check` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.3-alpha - 2026-12-18
+
+### Changed
+
+- The development requirements take `phil/ujo` 0.2, the minor version published on 2026-12-15, and no earlier one.
+
+### Security
+
+- Refuses `symfony/validator` and `symfony/workflow` before 8.2.2 when installed: the package runs them when the
+  application has them, and the security releases of Symfony of 2026-12-16 fix the advisories on the earlier versions,
+  which are no longer accepted. The advisories fixed: `symfony/validator` `CVE-2026-151738` (high); `symfony/workflow`
+  `CVE-2026-151742`.
 
 ## 0.1.2-alpha - 2026-11-25
 
